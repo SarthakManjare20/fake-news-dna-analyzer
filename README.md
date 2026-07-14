@@ -2,9 +2,9 @@
 
 A full-stack tool that analyzes articles and WhatsApp forwards for misinformation — going beyond simple headline-checking by extracting individual claims, cross-referencing them against real fact-check databases, and scoring the credibility of the source itself.
 
-![App Screenshot](docs/screenshot1.png)
-![App Screenshot](docs/screenshot2.png)
-![App Screenshot](docs/screenshot3.png)
+![App Screenshot](docs/Screenshot1.png)
+![App Screenshot](docs/Screenshot2.png)
+![App Screenshot](docs/Screenshot3.png)
 
 ## The Problem
 
