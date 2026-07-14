@@ -1,0 +1,21 @@
+# Python
+nlp-service/venv/
+nlp-service/__pycache__/
+nlp-service/app/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node
+backend/node_modules/
+frontend/node_modules/
+
+# Environment secrets - NEVER commit these
+.env
+**/.env
+
+# Build output
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
